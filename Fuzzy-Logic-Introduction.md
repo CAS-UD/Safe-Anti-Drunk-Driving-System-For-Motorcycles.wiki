@@ -18,6 +18,8 @@ In fuzzy sets, the boundary is fuzzy and gradual. Elements at the boundary have 
 
 ### Membership function
 
+The membership function is expressed mathematically and assigns a value between 0 and 1 to each element, indicating the extent to which that element belongs to the fuzzy set. Values closer to **1** indicate _stronger membership_ in the set, while values closer to **0** indicate _weaker membership_.
+
 
 
 <p align="center">
@@ -28,4 +30,31 @@ In fuzzy sets, the boundary is fuzzy and gradual. Elements at the boundary have 
 </p>
 
 
+<p align="center">
+<picture>
+	<source media="(prefers-color-scheme: dark)" srcset="https://github.com/CAS-UD/Safe-Anti-Drunk-Driving-System-For-Motorcycles/assets/108906031/cfc8f37f-f67c-4155-8e08-5eba8e91ec8f">
+	<img align="center" alt="i" src="https://github.com/CAS-UD/Safe-Anti-Drunk-Driving-System-For-Motorcycles/assets/108906031/f516dddc-480f-4157-82ab-263556a69704" >
+</picture>
+</p>
 
+
+![image]()
+
+
+
+
+
+> [!NOTE]
+> Useful information that users should know, even when skimming content.
+
+> [!TIP]
+> Helpful advice for doing things better or more easily.
+
+> [!IMPORTANT]
+> Key information users need to know to achieve their goal.
+
+> [!WARNING]
+> Urgent info that needs immediate user attention to avoid problems.
+
+> [!CAUTION]
+> Advises about risks or negative outcomes of certain actions.
