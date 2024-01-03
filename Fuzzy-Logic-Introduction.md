@@ -1,4 +1,4 @@
-Welcome to the Safe-Anti-Drunk-Driving-System-For-Motorcycles wiki!
+This is a compilation of some terms that we must be clear about before understanding how Fuzzy Logic works in a system.
 
 ### Sets
 In classical sets, the boundary is sharp and well-defined. An element either fully belongs to the set or does not belong at all. There is no ambiguity regarding the membership of an element in the set. <br>
@@ -37,15 +37,22 @@ Triangular and trapezoidal membership functions are widely favored in fuzzy logi
 </p>
 
 
-
-
-
-
-
-
 > [!NOTE]
 > The formulas for each one differ slightly.
 
+### Linguistic Variable
+A linguistic variable is a variable whose values are linguistic terms, words, or phrases that describe properties of an object or situation. Unlike variables in classical logic that take precise values, linguistic variables use terms like “high”, “low”, or “medium” to represent the inherent imprecision in natural language.
+
+### Universe of Discourse
+Refers to the complete set of possible values that a variable, whether numerical or linguistic, can take. It is the range or domain in which the variable exists and defines all possible instances that can be considered.
+
+[comment]: <> (Lingüistica)
+<p align="center">
+<picture>
+	<source media="(prefers-color-scheme: dark)" srcset="https://github.com/CAS-UD/Safe-Anti-Drunk-Driving-System-For-Motorcycles/assets/90933717/f38ddd07-8db6-4f9f-87dd-67fa63b1ea24">
+	<img align="center" alt="i" src="https://github.com/CAS-UD/Safe-Anti-Drunk-Driving-System-For-Motorcycles/assets/90933717/7c9b0742-23b2-4afe-8e92-d2f340a65286" width="45%">
+</picture>
+</p>
 
 
 
@@ -76,14 +83,7 @@ Triangular and trapezoidal membership functions are widely favored in fuzzy logi
 
 
 
-> [!TIP]
-> Helpful advice for doing things better or more easily.
 
-> [!IMPORTANT]
-> Key information users need to know to achieve their goal.
 
-> [!WARNING]
-> Urgent info that needs immediate user attention to avoid problems.
 
-> [!CAUTION]
-> Advises about risks or negative outcomes of certain actions.
+
