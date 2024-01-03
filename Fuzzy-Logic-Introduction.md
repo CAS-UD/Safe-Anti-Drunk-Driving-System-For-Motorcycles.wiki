@@ -50,7 +50,7 @@ Refers to the complete set of possible values that a variable, whether numerical
 <p align="center">
 <picture>
 	<source media="(prefers-color-scheme: dark)" srcset="https://github.com/CAS-UD/Safe-Anti-Drunk-Driving-System-For-Motorcycles/assets/90933717/f38ddd07-8db6-4f9f-87dd-67fa63b1ea24">
-	<img align="center" alt="i" src="https://github.com/CAS-UD/Safe-Anti-Drunk-Driving-System-For-Motorcycles/assets/90933717/7c9b0742-23b2-4afe-8e92-d2f340a65286" width="45%">
+	<img align="center" alt="i" src="https://github.com/CAS-UD/Safe-Anti-Drunk-Driving-System-For-Motorcycles/assets/90933717/7c9b0742-23b2-4afe-8e92-d2f340a65286" width="70%">
 </picture>
 </p>
 
